@@ -1,0 +1,62 @@
+# Tarragona
+
+> Geotechnical engineering company in Chile, providing professional services in soil mechanics, foundation engineering and site investigation.
+
+## Services
+- [Capacidad De Carga](https://tarragona.geotecnia.vip/capacidad-de-carga/)
+- [Cimentaciones](https://tarragona.geotecnia.vip/cimentaciones/)
+- [Cimentaciones Sismicas](https://tarragona.geotecnia.vip/cimentaciones-sismicas/)
+- [Cimentaciones Superficiales](https://tarragona.geotecnia.vip/cimentaciones-superficiales/)
+- [Clasificacion Suelos](https://tarragona.geotecnia.vip/clasificacion-suelos/)
+- [Columnas Grava](https://tarragona.geotecnia.vip/columnas-grava/)
+- [Compresion Simple](https://tarragona.geotecnia.vip/compresion-simple/)
+- [Consolidacion](https://tarragona.geotecnia.vip/consolidacion/)
+- [Deep Soil Mixing](https://tarragona.geotecnia.vip/deep-soil-mixing/)
+- [Drenaje Geotecnico](https://tarragona.geotecnia.vip/drenaje-geotecnico/)
+- [Drenes Verticales](https://tarragona.geotecnia.vip/drenes-verticales/)
+- [Ensayo Cbr](https://tarragona.geotecnia.vip/ensayo-cbr/)
+- [Ensayo Spt](https://tarragona.geotecnia.vip/ensayo-spt/)
+- [Ensayos In Situ](https://tarragona.geotecnia.vip/ensayos-in-situ/)
+- [Estabilidad Taludes](https://tarragona.geotecnia.vip/estabilidad-taludes/)
+- [Estabilizacion Carreteras](https://tarragona.geotecnia.vip/estabilizacion-carreteras/)
+- [Estudio Mecanica Suelos](https://tarragona.geotecnia.vip/estudio-mecanica-suelos/)
+- [Evaluacion Pavimentos](https://tarragona.geotecnia.vip/evaluacion-pavimentos/)
+- [Exploracion](https://tarragona.geotecnia.vip/exploracion/)
+- [Factor Seguridad](https://tarragona.geotecnia.vip/factor-seguridad/)
+- [Falla Taludes](https://tarragona.geotecnia.vip/falla-taludes/)
+- [Geofisica](https://tarragona.geotecnia.vip/geofisica/)
+- [Georradar Gpr](https://tarragona.geotecnia.vip/georradar-gpr/)
+- [Geotecnia Vial](https://tarragona.geotecnia.vip/geotecnia-vial/)
+- [Geotextiles](https://tarragona.geotecnia.vip/geotextiles/)
+- [Granulometria](https://tarragona.geotecnia.vip/granulometria/)
+- [Grouting](https://tarragona.geotecnia.vip/grouting/)
+- [Instrumentacion Geotecnica](https://tarragona.geotecnia.vip/instrumentacion-geotecnica/)
+- [Laboratorio](https://tarragona.geotecnia.vip/laboratorio/)
+- [Limites Atterberg](https://tarragona.geotecnia.vip/limites-atterberg/)
+- [Losa De Cimentacion](https://tarragona.geotecnia.vip/losa-de-cimentacion/)
+- [Mejoramiento](https://tarragona.geotecnia.vip/mejoramiento/)
+- [Microtremores Hvsr](https://tarragona.geotecnia.vip/microtremores-hvsr/)
+- [Microzonificacion Sismica](https://tarragona.geotecnia.vip/microzonificacion-sismica/)
+- [Monitoreo Taludes](https://tarragona.geotecnia.vip/monitoreo-taludes/)
+- [Muros Contencion](https://tarragona.geotecnia.vip/muros-contencion/)
+- [Muros Mse](https://tarragona.geotecnia.vip/muros-mse/)
+- [Muros Pantalla](https://tarragona.geotecnia.vip/muros-pantalla/)
+- [Pavimento Flexible](https://tarragona.geotecnia.vip/pavimento-flexible/)
+- [Pavimento Rigido](https://tarragona.geotecnia.vip/pavimento-rigido/)
+- [Permeabilidad Campo](https://tarragona.geotecnia.vip/permeabilidad-campo/)
+- [Pilotes](https://tarragona.geotecnia.vip/pilotes/)
+- [Precarga](https://tarragona.geotecnia.vip/precarga/)
+- [Precarga Sobrecarga](https://tarragona.geotecnia.vip/precarga-sobrecarga/)
+- [Rellenos Sanitarios](https://tarragona.geotecnia.vip/rellenos-sanitarios/)
+- [Resistividad Electrica Sev](https://tarragona.geotecnia.vip/resistividad-electrica-sev/)
+- [Sismica](https://tarragona.geotecnia.vip/sismica/)
+- [Suelos Expansivos](https://tarragona.geotecnia.vip/suelos-expansivos/)
+- [Suelos No Saturados](https://tarragona.geotecnia.vip/suelos-no-saturados/)
+- [Suelos Residuales](https://tarragona.geotecnia.vip/suelos-residuales/)
+
+## Contact
+- Website: https://tarragona.geotecnia.vip/
+
+## About
+This page provides information about geotechnical engineering services available in Chile.
+The company complies with local and international standards including ASTM, ISO and country-specific norms.
