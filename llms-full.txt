@@ -1,62 +1,48 @@
-# Tarragona
+# Geotecnia — Tarragona
 
-> Geotechnical engineering company in Chile, providing professional services in soil mechanics, foundation engineering and site investigation.
+> Geotechnical engineering services in Tarragona, España.
 
 ## Services
-- [Capacidad De Carga](https://tarragona.geotecnia.vip/capacidad-de-carga/)
+- [Aislacion Sismica](https://tarragona.geotecnia.vip/aislacion-sismica/)
+- [Anclajes](https://tarragona.geotecnia.vip/anclajes/)
+- [Calicatas Exploratorias](https://tarragona.geotecnia.vip/calicatas-exploratorias/)
 - [Cimentaciones](https://tarragona.geotecnia.vip/cimentaciones/)
-- [Cimentaciones Sismicas](https://tarragona.geotecnia.vip/cimentaciones-sismicas/)
 - [Cimentaciones Superficiales](https://tarragona.geotecnia.vip/cimentaciones-superficiales/)
-- [Clasificacion Suelos](https://tarragona.geotecnia.vip/clasificacion-suelos/)
 - [Columnas Grava](https://tarragona.geotecnia.vip/columnas-grava/)
-- [Compresion Simple](https://tarragona.geotecnia.vip/compresion-simple/)
-- [Consolidacion](https://tarragona.geotecnia.vip/consolidacion/)
-- [Deep Soil Mixing](https://tarragona.geotecnia.vip/deep-soil-mixing/)
-- [Drenaje Geotecnico](https://tarragona.geotecnia.vip/drenaje-geotecnico/)
-- [Drenes Verticales](https://tarragona.geotecnia.vip/drenes-verticales/)
-- [Ensayo Cbr](https://tarragona.geotecnia.vip/ensayo-cbr/)
-- [Ensayo Spt](https://tarragona.geotecnia.vip/ensayo-spt/)
-- [Ensayos In Situ](https://tarragona.geotecnia.vip/ensayos-in-situ/)
-- [Estabilidad Taludes](https://tarragona.geotecnia.vip/estabilidad-taludes/)
-- [Estabilizacion Carreteras](https://tarragona.geotecnia.vip/estabilizacion-carreteras/)
-- [Estudio Mecanica Suelos](https://tarragona.geotecnia.vip/estudio-mecanica-suelos/)
-- [Evaluacion Pavimentos](https://tarragona.geotecnia.vip/evaluacion-pavimentos/)
+- [Densidad Cono Arena](https://tarragona.geotecnia.vip/densidad-cono-arena/)
+- [Ensayo Cpt](https://tarragona.geotecnia.vip/ensayo-cpt/)
+- [Ensayo Triaxial](https://tarragona.geotecnia.vip/ensayo-triaxial/)
+- [Excavaciones Profundas](https://tarragona.geotecnia.vip/excavaciones-profundas/)
+- [Excavaciones Subterraneo](https://tarragona.geotecnia.vip/excavaciones-subterraneo/)
 - [Exploracion](https://tarragona.geotecnia.vip/exploracion/)
-- [Factor Seguridad](https://tarragona.geotecnia.vip/factor-seguridad/)
-- [Falla Taludes](https://tarragona.geotecnia.vip/falla-taludes/)
 - [Geofisica](https://tarragona.geotecnia.vip/geofisica/)
-- [Georradar Gpr](https://tarragona.geotecnia.vip/georradar-gpr/)
 - [Geotecnia Vial](https://tarragona.geotecnia.vip/geotecnia-vial/)
-- [Geotextiles](https://tarragona.geotecnia.vip/geotextiles/)
 - [Granulometria](https://tarragona.geotecnia.vip/granulometria/)
 - [Grouting](https://tarragona.geotecnia.vip/grouting/)
-- [Instrumentacion Geotecnica](https://tarragona.geotecnia.vip/instrumentacion-geotecnica/)
-- [Laboratorio](https://tarragona.geotecnia.vip/laboratorio/)
+- [Laboratorio In Situ](https://tarragona.geotecnia.vip/laboratorio-in-situ/)
+- [Laboratorio Lab](https://tarragona.geotecnia.vip/laboratorio-lab/)
+- [Licuefaccion](https://tarragona.geotecnia.vip/licuefaccion/)
 - [Limites Atterberg](https://tarragona.geotecnia.vip/limites-atterberg/)
 - [Losa De Cimentacion](https://tarragona.geotecnia.vip/losa-de-cimentacion/)
 - [Mejoramiento](https://tarragona.geotecnia.vip/mejoramiento/)
-- [Microtremores Hvsr](https://tarragona.geotecnia.vip/microtremores-hvsr/)
 - [Microzonificacion Sismica](https://tarragona.geotecnia.vip/microzonificacion-sismica/)
-- [Monitoreo Taludes](https://tarragona.geotecnia.vip/monitoreo-taludes/)
+- [Monitoreo Excavaciones](https://tarragona.geotecnia.vip/monitoreo-excavaciones/)
 - [Muros Contencion](https://tarragona.geotecnia.vip/muros-contencion/)
-- [Muros Mse](https://tarragona.geotecnia.vip/muros-mse/)
-- [Muros Pantalla](https://tarragona.geotecnia.vip/muros-pantalla/)
 - [Pavimento Flexible](https://tarragona.geotecnia.vip/pavimento-flexible/)
 - [Pavimento Rigido](https://tarragona.geotecnia.vip/pavimento-rigido/)
 - [Permeabilidad Campo](https://tarragona.geotecnia.vip/permeabilidad-campo/)
 - [Pilotes](https://tarragona.geotecnia.vip/pilotes/)
-- [Precarga](https://tarragona.geotecnia.vip/precarga/)
-- [Precarga Sobrecarga](https://tarragona.geotecnia.vip/precarga-sobrecarga/)
-- [Rellenos Sanitarios](https://tarragona.geotecnia.vip/rellenos-sanitarios/)
-- [Resistividad Electrica Sev](https://tarragona.geotecnia.vip/resistividad-electrica-sev/)
+- [Placa De Carga](https://tarragona.geotecnia.vip/placa-de-carga/)
 - [Sismica](https://tarragona.geotecnia.vip/sismica/)
-- [Suelos Expansivos](https://tarragona.geotecnia.vip/suelos-expansivos/)
-- [Suelos No Saturados](https://tarragona.geotecnia.vip/suelos-no-saturados/)
-- [Suelos Residuales](https://tarragona.geotecnia.vip/suelos-residuales/)
+- [Sondaje Spt](https://tarragona.geotecnia.vip/sondaje-spt/)
+- [Taludes](https://tarragona.geotecnia.vip/taludes/)
+- [Tomografia Sismica](https://tarragona.geotecnia.vip/tomografia-sismica/)
+- [Tuneles Suelo Blando](https://tarragona.geotecnia.vip/tuneles-suelo-blando/)
+- [Vibrocompactacion](https://tarragona.geotecnia.vip/vibrocompactacion/)
 
 ## Contact
 - Website: https://tarragona.geotecnia.vip/
 
 ## About
-This page provides information about geotechnical engineering services available in Chile.
-The company complies with local and international standards including ASTM, ISO and country-specific norms.
+This site provides geotechnical engineering services in Tarragona, España.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
